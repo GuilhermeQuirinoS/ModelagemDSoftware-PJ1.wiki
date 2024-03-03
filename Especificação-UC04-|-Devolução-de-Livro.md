@@ -13,6 +13,11 @@
 2. Login
 3. Senha [FS01]
 4. Seleciona "Devolução de livro"
+5. Sistema solicita R.A do aluno [FS-02]
+6. Sistema mostra livros a serem devolvidos pelo aluno
+7. Bibliotecária seleciona livro devolvido dentro do sistema
+8. Analisa se há pendências de devolução existentes (multas)
+9. Bibliotecário confirma devolução no sistema
 
 ```
 
