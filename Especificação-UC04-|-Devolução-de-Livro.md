@@ -34,8 +34,16 @@
 ### [FS02]
 
 ```
-1. Erro ao adicionar o livro
-2. Retorna ao passo 3 do Fluxo Principal
+1. R.A inválido
+2. Sistema solicita R.A novamente
+```
+
+### [FS03]
+
+```
+1. R.A não cadastrado
+2. Sistema retorna para página principal
+3. Bibliotecário vai para "Cadastrar usuário" UC-01
 ```
 
 
