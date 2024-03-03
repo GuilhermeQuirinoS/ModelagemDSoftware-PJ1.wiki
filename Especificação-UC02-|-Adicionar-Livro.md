@@ -11,9 +11,9 @@
 ```
 1. Login
 2. Senha [FS01]
-3. Selecionar "Cadastrar Usuário"
-4. Sitema solicita R.A do aluno [FS02]
-5. Sistema solicita senha do aluno [FS03]
+3. Selecionar "Adicionar Livro"
+4. Sitema solicita atributos do livro (nome, autor, gênero e quantidade)
+5. Sistema finaliza adição do livro [FS02]
 ```
 
 ***
@@ -29,14 +29,8 @@
 ### [FS02]
 
 ```
-1. R.A inválido
-2. Sistema solicita R.A novamente
+1. Erro ao adicionar o livro
+2. Retorna ao passo 3 do Fluxo Principal
 ```
 
-### [FS03]
-
-```
-1. Erro ao realizar cadastro
-2. Retorna para o passo 3 do Fluxo Principal
-```
 
