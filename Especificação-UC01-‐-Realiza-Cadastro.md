@@ -4,8 +4,6 @@
 | Sumário                 | Realizar o cadastro no Sistema            |
 | Pré-Condições           | NULL|
 | Pós-Condições           | NULL |
-| Ponto de Inclusão       | Não há nenhum Ponto de Inclusão           |
-| Ponto de Extensão       | Não há nenhum Ponto de Extensão           |
 
 ***
 
