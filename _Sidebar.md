@@ -14,6 +14,6 @@
 * 🏷️ [Especificação | UC04](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Especificação-UC04-%7C-Devolução-de-Livro)
 * 🏷️ [Especificação | UC05]
 * 🏷️ [Especificação | UC06]
-* 🏷️ [Especificação | UC07](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-UC07-%7C-Interage-com-Painel)
+* 🏷️ [Especificação | UC07](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Especificação-UC07-%7C-Consultar-Acervo)
 
 ***
