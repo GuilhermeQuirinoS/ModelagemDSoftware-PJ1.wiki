@@ -1,4 +1,4 @@
-| UC02  | Devolução de Livro
+| UC04  | Devolução de Livro
 |-------------------------|--------------------------------------------|
 | Atores                  | Bibliotcário e Aluno |
 | Sumário                 | Devolve o livro emprestado ao acervo da bblioteca         |
