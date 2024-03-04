@@ -12,7 +12,7 @@
 * 🏷️ [Especificação | UC02](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Especificação-UC02-%7C-Adicionar-Livro/)
 * 🏷️ [Especificação | UC03](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Especificação-UC03-%7C-Emprestimo-de-Livro)
 * 🏷️ [Especificação | UC04](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Especificação-UC04-%7C-Devolução-de-Livro)
-* 🏷️ [Especificação | UC05]
+* 🏷️ [Especificação | UC05](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Especificação-UC05-%7C--Renovação-de-Empréstimo)
 * 🏷️ [Especificação | UC06]
 * 🏷️ [Especificação | UC07](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Especificação-UC07-%7C-Consultar-Acervo)
 
