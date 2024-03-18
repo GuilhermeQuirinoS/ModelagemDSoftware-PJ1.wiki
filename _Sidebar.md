@@ -17,3 +17,5 @@
 * 🏷️ **[Especificação | UC07](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Especificação-UC07-%7C-Consultar-Acervo)**
 
 ***
+
+* 📝 **[Diagrama de Classe](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Classe)**
