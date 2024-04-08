@@ -22,4 +22,4 @@
 
 ***
 
-* 📝 **[Diagrama de Sequência](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Sequencia)**
+* 📝 **[Diagrama de Sequência](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Sequência)**
