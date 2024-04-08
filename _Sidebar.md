@@ -19,3 +19,7 @@
 ***
 
 * 📝 **[Diagrama de Classe](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Classe)**
+
+***
+
+* 📝 **[Diagrama de Sequência](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Sequencia)**
