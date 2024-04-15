@@ -23,3 +23,9 @@
 ***
 
 * 📝 **[Diagrama de Sequência](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Sequência)**
+
+***
+* 📋 **[Diagrama de Estado | Bibliotecario](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Estado-%7C-Bibliotecario)**
+* 📋 **[Diagrama de Estado | Cadastro](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Estado-%7C-Cadastro)**
+* 📋 **[Diagrama de Estado | Livro](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Estado-%7C-Livro)**
+* 📋 **[Diagrama de Estado | Multa](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Estado-%7C-Multa)**
