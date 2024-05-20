@@ -1,65 +1,58 @@
-| UC03  | Empréstimo de livro
-|-------------------------|--------------------------------------------|
-| Atores                  | Bibliotcário e aluno |
-| Sumário                 | Realiza empréstimo de livro para o aluno         |
-| Pré-Condições           | Livro disponível para empréstimo |
-| Pós-Condições           | Livro em posse do aluno por um período de tempo |
-***
+| UC02  | Solicitar |
+|-------------------|--------------------------------------------|
+| **Atores**        | Servidor                                   |
+| **Sumário**       | Permite a solicitação ao servidor de conteúdo            |
+| **Pré-Condições** | NULL                                       |
+| **Pós-Condições** | NULL                                       |
 
-### Fluxo Principal
+# Fluxo Principal
 
-```
-1. Aluno consulta acervo [FS-06]
-2. Aluno solicita empréstimo
-3. Bibliotecário realiza login
-4. Senha [FS-01]
-5. Seleciona Empréstimo
-6. Sistema solicita nome e autor do livro
-7. Sistema solicita RA e senha do aluno [FS01/FS04]
-8. Sistema confirma empréstimo
-9. Sistema mostra data de devolução do livro [FS05]
-```
+## 1. Receber requisição de conteúdo
+- O sistema recebe uma solicitação de conteúdo.
 
-***
-## Fluxo Alternativo
+## 2. Converter URL para IP via servidor DNS
+- O sistema converte a URL fornecida para um endereço IP utilizando um servidor DNS.
 
-### [FS01]
+## 3. Buscar o conteúdo solicitado (F001, F002, F003)
+- O sistema busca o conteúdo solicitado com base no protocolo correspondente.
 
-```
-1. Senha digitada é invalida 
-2. Sistema solicita a senha novamente
-```
+## 4. Retornar o conteúdo solicitado como resposta (F004)
+- O sistema retorna o conteúdo solicitado ao usuário.
 
-### [FS02]
+# Fluxos Alternativos
 
-```
-1. R.A inválido
-2. Sistema solicita R.A novamente
-```
+## (F001) Fluxo Alternativo - Busca HTTP
 
-### [FS03]
+### 1. Carregar arquivos HTTP
+- O sistema carrega os arquivos HTTP solicitados.
 
-```
-1. R.A não cadastrado
-2. Sistema retorna para página principal
-3. Bibliotecário vai para "Cadastrar usuário" UC-01
-```
-### [FS04]
+### 2. Retornar ao passo 3 do fluxo principal
+- O fluxo retorna ao passo 3 do fluxo principal para continuar o processo.
 
-```
-1. R.A informado não corresponde com aluno
-2. Bibliotecário retorna a pagina e solicita novamente
-3. R.A e carteirinha do aluno para confirmação de R.A
-```
-### [FS05]
+## (F002) Fluxo Alternativo - Busca FTP
 
-```
-1. Erro de confirmação
-2. Sistema retorna ao passo 1 do Fluxo Principal
-```
-### [FS06]
+### 1. Carregar documentos FTP
+- O sistema carrega os documentos solicitados via FTP.
 
-```
-1. Acervo não disponível/não existente
-2. Retorna para pesquisa após apresentar erro
-```
+### 2. Retornar ao passo 3 do fluxo principal
+- O fluxo retorna ao passo 3 do fluxo principal para continuar o processo.
+
+## (F003) Fluxo Alternativo - Busca SMTP
+
+### 1. Carregar conteúdo dos emails
+- O sistema carrega o conteúdo dos emails solicitados via SMTP.
+
+### 2. Retornar ao passo 3 do fluxo principal
+- O fluxo retorna ao passo 3 do fluxo principal para continuar o processo.
+
+## (F004) Fluxo Alternativo - Conteúdo Não Encontrado
+
+### 1. Conteúdo não encontrado
+- O sistema não encontra o conteúdo solicitado.
+
+### 2. Retornar erro como resposta
+- O sistema retorna um erro informando que o conteúdo não foi encontrado.
+
+---
+
+Essa formatação segue o estilo solicitado e é adequada para inclusão em uma Wiki do GitHub ou outro documento similar.
