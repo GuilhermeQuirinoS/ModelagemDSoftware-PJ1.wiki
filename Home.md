@@ -40,5 +40,4 @@ O sistema registra o pagamento e atualiza o status da multa.
 Os alunos podem pesquisar livros por título, autor ou categoria.
 O sistema exibe informações detalhadas sobre os livros encontrados.
 
-Espero que essa descrição ajude a iniciar o projeto de modelagem de software para o sistema de biblioteca da Universidade FEI. Se precisar de mais detalhes ou tiver outras perguntas, estou à disposição! 📚🔍💻
 
